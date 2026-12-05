@@ -1,0 +1,15 @@
+/node_modules
+/oh_modules
+/.preview
+/build
+/.hvigor
+/.idea
+*.iml
+/local.properties
+/.cxx
+/entry/build
+/entry/.preview
+/entry/oh_modules
+/entry/.test
+docs/screenshots/_*
+.DS_Store

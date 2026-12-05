@@ -1,0 +1,7 @@
+{
+  "src": [
+    "pages/Summary",
+    "pages/AddRecord",
+    "pages/RecordList"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "account_book",
+  "version": "1.0.0",
+  "description": "移动应用开发基础期末大作业：个人记账本",
+  "main": "",
+  "author": "齐轶",
+  "license": "Apache-2.0",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.19"
+  }
+}
